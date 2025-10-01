@@ -1,0 +1,8 @@
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Pérez (Confirmada) | Valoración: 3
+Paciente:1021513736 | Cita: 2025-10-06 17:40 - Ginecología con Dr. Pérez (Confirmada) | Valoración: 1
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Gómez (Confirmada) | Valoración: 3
+Paciente:1021513736 | Cita: 2025-10-01 09:00 - Cardiología con Dr. Pérez (Confirmada) | Valoración: 1
+Paciente:1021513736 | Cita: 2025-10-02 07:00 - Medicina General con Dr. Gómez (Confirmada) | Valoración: 5
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Gómez (Confirmada) | Valoración: 5
+Paciente:1023865846 | Cita: 2025-10-01 07:00 - Pediatría con Dr. Gómez (Confirmada) | Valoración: 5
+Paciente:1021513736 | Cita: 2025-10-01 07:40 - Pediatría con Dr. Gómez (Confirmada) | Valoración: 3

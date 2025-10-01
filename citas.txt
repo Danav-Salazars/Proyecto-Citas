@@ -1,0 +1,34 @@
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,true
+Ortopedia,2025-10-01,09:40,Dr. Gómez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,false
+Ortopedia,2025-10-31,19:00,Dra. Martínez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,true
+Ortopedia,2025-10-01,09:40,Dr. Gómez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,false
+Ortopedia,2025-10-31,19:00,Dra. Martínez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,true
+Ortopedia,2025-10-01,09:40,Dr. Gómez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,false
+Ortopedia,2025-10-31,19:00,Dra. Martínez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,true
+Ortopedia,2025-10-01,09:40,Dr. Gómez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,false
+Ortopedia,2025-10-31,19:00,Dra. Martínez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,true
+Ortopedia,2025-10-01,09:40,Dr. Gómez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,false
+Ortopedia,2025-10-31,19:00,Dra. Martínez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,true
+Ortopedia,2025-10-01,09:40,Dr. Gómez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,false
+Ortopedia,2025-10-31,19:00,Dra. Martínez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,true
+Ortopedia,2025-10-01,09:40,Dr. Gómez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,false
+Ortopedia,2025-10-31,19:00,Dra. Martínez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,true
+Ortopedia,2025-10-01,09:40,Dr. Gómez,3112959097,false,false
+Pediatría,2025-10-01,07:00,Dr. Gómez,3112959097,false,false
+Ortopedia,2025-10-31,19:00,Dra. Martínez,3112959097,false,false
+Medicina General,2025-10-01,07:00,Dr. Gómez,1023865846,false,false
+Medicina General,2025-10-01,07:00,Dr. Gómez,1021513736,false,false

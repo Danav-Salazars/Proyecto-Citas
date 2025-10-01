@@ -1,0 +1,24 @@
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: fdfdf
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Pérez (Cancelada) | Motivo: no puedo asisir 
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: no pue or
+Paciente:1021513736 | Cita: 2025-10-01 09:00 - Cardiología con Dr. Pérez (Cancelada) | Motivo: no puedo
+Paciente:1021513736 | Cita: 2025-10-01 09:00 - Cardiología con Dr. Gómez (Cancelada) | Motivo: no puedo ir
+Paciente:1021513736 | Cita: 2025-10-01 09:00 - Cardiología con Dr. Gómez (Cancelada) | Motivo: ,jk
+Paciente:1021513736 | Cita: 2025-10-02 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: k
+Paciente:1021513736 | Cita: 2025-10-02 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: kj
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: kjkj
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: ewew
+Paciente:1021513736 | Cita: 2025-10-02 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: we
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: e
+Paciente:1021513736 | Cita: 2025-10-02 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: e
+Paciente:1021513736 | Cita: 2025-10-01 07:40 - Pediatría con Dr. Gómez (Cancelada) | Motivo: e
+Paciente:1021513736 | Cita: 2025-10-02 09:40 - Cardiología con Dr. Gómez (Cancelada) | Motivo: ee
+Paciente:1021513736 | Cita: 2025-10-02 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: e
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: e
+Paciente:1021513736 | Cita: 2025-10-02 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: ewe
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Gómez (Cancelada) | Motivo: ewe
+Paciente:1021513736 | Cita: 2025-10-01 07:40 - Pediatría con Dr. Gómez (Cancelada) | Motivo: ewew
+Paciente:1023865846 | Cita: 2025-10-01 07:00 - Pediatría con Dr. Gómez (Cancelada) | Motivo: No puedo tengo novio
+Paciente:1021513736 | Cita: 2025-10-01 17:40 - Ginecología con Dr. Gómez (Cancelada) | Motivo: gthgt
+Paciente:1021513736 | Cita: 2025-10-01 07:40 - Pediatría con Dr. Gómez (Cancelada) | Motivo: kk
+Paciente:1021513736 | Cita: 2025-10-01 07:00 - Medicina General con Dr. Pérez (Cancelada) | Motivo: hhgh

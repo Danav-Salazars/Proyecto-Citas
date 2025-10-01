@@ -1,0 +1,18 @@
+1021513736 Salazar,1021513736,1021Dana*,Calle 15a,3223593680,danavalentina@gmail.co,200760049,Canada
+1021513736 Salazar,1021513736,1021Dana*,Calle 15a,3223593685,danavalentina@gmail.com,2007-060-04,Canada
+da da,1023865846,1021Dana*,Dana,3112959097,Danitabebe@gmail.co,2007-04-06,villa
+dana salazar,3112959097,1021Dana*,calle 14,3223593685,dana@gmail.com,2007-06-05,canaada
+1021513736 Salazar,1021513736,1021Dana*,Calle 15a,3223593680,danavalentina@gmail.co,20076004,Canada
+1021513736 Salazar,1021513736,1021Dana*,Calle 15a,3223593685,danavalentina@gmail.com,2007-060-04,Canada
+da da,1023865846,1021Dana*,dana,3223593685,dana@gmail.c,2007-04-06,villa
+dana salazar,3112959097,1021Dana*,calle 14,3223593685,dana@gmail.com,2007-06-05,canaada
+dana salazar,1021513737,1021Dana*,calle 15,3112959097,dana@gmail.com,2007-02-07,san miguel
+1021513736 Salazar,1021513736,1021Dana*,Calle 15a,3223593680,danavalentina@gmail.co,200760049,Canada
+1021513736 Salazar,1021513736,1021Dana*,Calle 15a,3223593685,danavalentina@gmail.com,2007-060-04,Canada
+da da,1023865846,1021Dana*,dana,3223593685,dana@gmail.c,2007-04-06,villa
+dana salazar,3112959097,1021Dana*,calle 14,3223593685,dana@gmail.com,2007-06-05,canaada
+1021513736 Salazar,1021513736,1021Dana*,Calle 15a,3223593680,danavalentina@gmail.co,20076004,Canada
+1021513736 Salazar,1021513736,1021Dana*,Calle 15a,3223593685,danavalentina@gmail.com,2007-060-04,Canada
+da da,1023865846,1021Dana*,dana,3223593685,dana@gmail.c,2007-04-06,villa
+dana salazar,3112959097,1021Dana*,calle 14,3223593685,dana@gmail.com,2007-06-05,canaada
+dana salazar,1021513737,1021Dana*,calle 15,3112959097,dana@gmail.com,2007-02-07,san miguel
